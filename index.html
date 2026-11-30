@@ -1,4 +1,4 @@
-
+sertoriofreitas062-dot.github.io
 <!DOCTYPE html>
 <html lang="id" class="dark scroll-smooth">
 <head>
@@ -237,4 +237,713 @@
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
                                     </svg>
-        
+                                    <span>Ganti Foto</span>
+                                </label>
+                                <input id="photoUploadInput" type="file" accept="image/*" class="hidden">
+
+                                <!-- Caption Nama & Lokasi di Bawah Foto -->
+                                <div class="absolute inset-x-0 bottom-0 z-10 p-5 text-white pointer-events-none">
+                                    <p class="text-xs uppercase tracking-widest text-amber-400 font-semibold">Profil Pribadi</p>
+                                    <h2 class="text-xl font-bold tracking-tight mt-0.5">Sertorio V. S. Freitas</h2>
+                                    <p class="text-xs text-zinc-300 mt-1 flex items-center gap-1.5">
+                                        <span>Dili, Timor-Leste</span>
+                                        <span class="text-amber-500">•</span>
+                                        <span>Manado, ID</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pesan bantuan kecil jika foto fallback aktif -->
+                        <p id="photoFallbackHint" class="hidden mt-3 text-center text-xs text-zinc-500 dark:text-zinc-400">
+                            Tips: Jika file <code class="px-1.5 py-0.5 rounded bg-zinc-200 dark:bg-zinc-800 font-mono">index.html</code> ini disimpan satu folder dengan <code class="px-1.5 py-0.5 rounded bg-zinc-200 dark:bg-zinc-800 font-mono">104863.jpg</code> di perangkat Anda, foto akan muncul otomatis tanpa perlu dipilih ulang.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BAGIAN 2: BIODATA LENGKAP (BENTO GRID) -->
+        <section id="biodata" class="py-12 sm:py-16 border-t border-zinc-200/80 dark:border-zinc-800/80">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400">Informasi Pribadi</p>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-zinc-900 dark:text-white mt-1">Biodata Lengkap</h2>
+                </div>
+                <!-- Jam Lokal Manado (WITA) Real-Time -->
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-xs sm:text-sm font-medium text-zinc-600 dark:text-zinc-300 shadow-sm self-start sm:self-auto">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                    <span>Waktu Manado (WITA):</span>
+                    <span id="manadoClock" class="font-bold text-zinc-900 dark:text-white tabular-nums">--:--:--</span>
+                </div>
+            </div>
+
+            <!-- Grid Kartu Biodata -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+                <!-- Kartu 1: Nama Lengkap -->
+                <div class="p-5 sm:p-6 rounded-3xl bg-white dark:bg-zinc-900/90 border border-zinc-200 dark:border-zinc-800 shadow-sm hover:border-amber-500/50 transition-colors">
+                    <div class="w-10 h-10 rounded-2xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                        </svg>
+                    </div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">Nama Lengkap</p>
+                    <p class="text-lg font-bold text-zinc-900 dark:text-white mt-1">Sertorio V. S. Freitas</p>
+                </div>
+
+                <!-- Kartu 2: Tempat, Tanggal Lahir -->
+                <div class="p-5 sm:p-6 rounded-3xl bg-white dark:bg-zinc-900/90 border border-zinc-200 dark:border-zinc-800 shadow-sm hover:border-amber-500/50 transition-colors">
+                    <div class="w-10 h-10 rounded-2xl bg-orange-500/15 text-orange-600 dark:text-orange-400 flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">Tempat, Tanggal Lahir</p>
+                    <p class="text-lg font-bold text-zinc-900 dark:text-white mt-1">Dili, 09-05-2005</p>
+                    <p id="birthdayCountdown" class="text-xs text-zinc-500 dark:text-zinc-400 mt-1.5">09 Mei 2005</p>
+                </div>
+
+                <!-- Kartu 3: Asal Negara -->
+                <div class="p-5 sm:p-6 rounded-3xl bg-white dark:bg-zinc-900/90 border border-zinc-200 dark:border-zinc-800 shadow-sm hover:border-amber-500/50 transition-colors">
+                    <div class="w-10 h-10 rounded-2xl bg-rose-500/15 text-rose-600 dark:text-rose-400 flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">Asal Negara</p>
+                    <p class="text-lg font-bold text-zinc-900 dark:text-white mt-1 flex items-center gap-2">
+                        Timor-Leste
+                        <svg class="w-5 h-3.5 rounded-sm shrink-0 shadow-sm" viewBox="0 0 36 24" aria-hidden="true">
+                            <rect width="36" height="24" fill="#DC241F"/>
+                            <polygon points="0,0 18,12 0,24" fill="#FFC726"/>
+                            <polygon points="0,0 12,12 0,24" fill="#000000"/>
+                            <polygon points="4.4,9.2 5.2,11.4 7.5,11.4 5.7,12.8 6.4,15 4.4,13.6 2.4,15 3.1,12.8 1.3,11.4 3.6,11.4" fill="#FFFFFF"/>
+                        </svg>
+                    </p>
+                    <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1.5">Berasal dari ibu kota Dili</p>
+                </div>
+
+                <!-- Kartu 4: Zodiak -->
+                <div class="p-5 sm:p-6 rounded-3xl bg-white dark:bg-zinc-900/90 border border-zinc-200 dark:border-zinc-800 shadow-sm hover:border-amber-500/50 transition-colors">
+                    <div class="w-10 h-10 rounded-2xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-4 text-lg font-bold">
+                        ♉
+                    </div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">Zodiak</p>
+                    <p class="text-lg font-bold text-zinc-900 dark:text-white mt-1">Taurus</p>
+                    <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1.5">Elemen Tanah • Konsisten, tangguh &amp; setia</p>
+                </div>
+
+                <!-- Kartu 5: Alamat Sekarang -->
+                <div class="p-5 sm:p-6 rounded-3xl bg-white dark:bg-zinc-900/90 border border-zinc-200 dark:border-zinc-800 shadow-sm hover:border-amber-500/50 transition-colors">
+                    <div class="w-10 h-10 rounded-2xl bg-sky-500/15 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                    </div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">Alamat Sekarang</p>
+                    <p class="text-lg font-bold text-zinc-900 dark:text-white mt-1">Manado, Sulawesi Utara</p>
+                    <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1.5">Domisili studi saat ini di Indonesia</p>
+                </div>
+
+                <!-- Kartu 6: Hobi Utama -->
+                <div class="p-5 sm:p-6 rounded-3xl bg-white dark:bg-zinc-900/90 border border-zinc-200 dark:border-zinc-800 shadow-sm hover:border-amber-500/50 transition-colors">
+                    <div class="w-10 h-10 rounded-2xl bg-violet-500/15 text-violet-600 dark:text-violet-400 flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">Hobi</p>
+                    <p class="text-lg font-bold text-zinc-900 dark:text-white mt-1">Bermain Bola / Game</p>
+                    <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1.5">Aktif di lapangan &amp; seru di dunia gaming</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN 3: PENDIDIKAN (UNSRAT) -->
+        <section id="pendidikan" class="py-12 sm:py-16 border-t border-zinc-200/80 dark:border-zinc-800/80">
+            <div class="mb-8">
+                <p class="text-xs font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400">Latar Belakang Akademik</p>
+                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-zinc-900 dark:text-white mt-1">Pendidikan Saat Ini</h2>
+            </div>
+
+            <!-- Kartu Utama Pendidikan -->
+            <div class="rounded-3xl bg-white dark:bg-zinc-900/90 border border-zinc-200 dark:border-zinc-800 shadow-sm overflow-hidden">
+                <div class="p-6 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <!-- Informasi Kampus -->
+                    <div class="lg:col-span-7 space-y-5">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 text-amber-700 dark:text-amber-300 text-xs font-bold">
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path d="M12 14l9-5-9-5-9 5 9 5z" />
+                                <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                            </svg>
+                            Pendidikan Tinggi • Aktif
+                        </div>
+
+                        <div>
+                            <h3 class="text-2xl sm:text-3xl font-extrabold text-zinc-900 dark:text-white leading-snug">
+                                Universitas Sam Ratulangi (UNSRAT)
+                            </h3>
+                            <p class="text-sm sm:text-base text-zinc-600 dark:text-zinc-400 mt-1">
+                                Bahu, Malalayang, Kota Manado, Sulawesi Utara
+                            </p>
+                        </div>
+
+                        <!-- Detail Fakultas & Prodi -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <div class="p-4 rounded-2xl bg-zinc-50 dark:bg-zinc-950/70 border border-zinc-200 dark:border-zinc-800">
+                                <p class="text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">Fakultas</p>
+                                <p class="text-base font-bold text-zinc-900 dark:text-white mt-1">Ekonomi dan Bisnis</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-zinc-50 dark:bg-zinc-950/70 border border-zinc-200 dark:border-zinc-800">
+                                <p class="text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">Program Studi</p>
+                                <p class="text-base font-bold text-amber-600 dark:text-amber-400 mt-1">Manajemen</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab Interaktif Fokus Studi Manajemen -->
+                    <div class="lg:col-span-5 rounded-2xl bg-zinc-50 dark:bg-zinc-950/80 border border-zinc-200 dark:border-zinc-800 p-5">
+                        <div class="flex flex-wrap gap-2 mb-4" role="tablist" aria-label="Fokus Akademik">
+                            <button type="button" data-tab="studi" class="edu-tab-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-amber-500 text-zinc-950 transition-colors">
+                                Fokus Studi
+                            </button>
+                            <button type="button" data-tab="minat" class="edu-tab-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-zinc-200/80 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-300 dark:hover:bg-zinc-700 transition-colors">
+                                Keterampilan
+                            </button>
+                            <button type="button" data-tab="visi" class="edu-tab-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-zinc-200/80 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-300 dark:hover:bg-zinc-700 transition-colors">
+                                Visi
+                            </button>
+                        </div>
+
+                        <!-- Panel Konten Tab -->
+                        <div id="eduTabContent" class="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed space-y-2.5">
+                            <p class="font-semibold text-zinc-900 dark:text-white">Ilmu Manajemen &amp; Bisnis Modern</p>
+                            <p>Mendalami perencanaan bisnis, manajemen organisasi, strategi pemasaran, keuangan, serta pengambilan keputusan yang efektif di Fakultas Ekonomi dan Bisnis UNSRAT.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN 4: HOBI & MINAT -->
+        <section id="hobi" class="py-12 sm:py-16 border-t border-zinc-200/80 dark:border-zinc-800/80">
+            <div class="mb-8">
+                <p class="text-xs font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400">Aktivitas &amp; Gaya Hidup</p>
+                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-zinc-900 dark:text-white mt-1">Hobi Favorit</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Kartu Hobi 1: Bermain Bola -->
+                <article class="group relative overflow-hidden rounded-3xl bg-white dark:bg-zinc-900/90 border border-zinc-200 dark:border-zinc-800 p-6 sm:p-8 shadow-sm hover:border-emerald-500/60 transition-all">
+                    <div class="flex items-start justify-between gap-4 mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-3xl group-hover:scale-110 transition-transform">
+                            ⚽
+                        </div>
+                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+                            Olahraga Tim
+                        </span>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-white">Bermain Bola</h3>
+                    <p class="text-sm sm:text-base text-zinc-600 dark:text-zinc-300 leading-relaxed mt-2.5">
+                        Sepak bola bukan hanya soal menjaga kebugaran fisik, tetapi juga melatih kerja sama tim, strategi di lapangan, komunikasi cepat, dan sportivitas bersama teman-teman.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mt-5">
+                        <span class="px-3 py-1 rounded-xl text-xs font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300">Kerja Sama Tim</span>
+                        <span class="px-3 py-1 rounded-xl text-xs font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300">Strategi</span>
+                        <span class="px-3 py-1 rounded-xl text-xs font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300">Sportivitas</span>
+                    </div>
+                </article>
+
+                <!-- Kartu Hobi 2: Bermain Game -->
+                <article class="group relative overflow-hidden rounded-3xl bg-white dark:bg-zinc-900/90 border border-zinc-200 dark:border-zinc-800 p-6 sm:p-8 shadow-sm hover:border-violet-500/60 transition-all">
+                    <div class="flex items-start justify-between gap-4 mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-violet-500/15 text-violet-600 dark:text-violet-400 flex items-center justify-center text-3xl group-hover:scale-110 transition-transform">
+                            🎮
+                        </div>
+                        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-violet-500/10 text-violet-700 dark:text-violet-300 border border-violet-500/20">
+                            Hiburan &amp; Strategi
+                        </span>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-white">Bermain Game</h3>
+                    <p class="text-sm sm:text-base text-zinc-600 dark:text-zinc-300 leading-relaxed mt-2.5">
+                        Mengisi waktu luang setelah perkuliahan dengan bermain game membantu melepas penat, mengasah refleks serta pengambilan keputusan cepat, dan mempererat kebersamaan saat mabar.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mt-5">
+                        <span class="px-3 py-1 rounded-xl text-xs font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300">Fokus &amp; Refleks</span>
+                        <span class="px-3 py-1 rounded-xl text-xs font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300">Mabar Seru</span>
+                        <span class="px-3 py-1 rounded-xl text-xs font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300">Taktik</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- BAGIAN 5: SAPA & BUKU TAMU SINGKAT -->
+        <section id="sapa" class="py-12 sm:py-16 border-t border-zinc-200/80 dark:border-zinc-800/80">
+            <div class="rounded-3xl bg-gradient-to-br from-zinc-900 via-zinc-900 to-zinc-800 dark:from-zinc-900 dark:via-zinc-900 dark:to-amber-950/30 border border-zinc-800 p-6 sm:p-10 text-white shadow-xl">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <!-- Kiri: Ajakan Berkenalan & Tombol Apresiasi -->
+                    <div class="lg:col-span-5 space-y-5">
+                        <p class="text-xs font-bold uppercase tracking-widest text-amber-400">Terhubung</p>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+                            Ingin Berkenalan atau Mabar?
+                        </h2>
+                        <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+                            Tinggalkan sapaan singkat untuk Sertorio di sini, baik sesama mahasiswa UNSRAT, teman dari Timor-Leste, maupun rekan sepermainan bola &amp; game!
+                        </p>
+
+                        <!-- Tombol Interaktif Beri Sapaan / Kudos -->
+                        <div class="pt-2 flex flex-wrap items-center gap-3">
+                            <button id="kudosBtn" type="button" class="inline-flex items-center gap-2.5 px-5 py-3 rounded-2xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-bold text-sm shadow-lg shadow-amber-500/20 transition-all active:scale-95">
+                                <span>👋</span>
+                                <span>Sapa Sertorio</span>
+                                <span id="kudosCount" class="px-2 py-0.5 rounded-lg bg-zinc-950/15 text-xs font-extrabold">12</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Kanan: Formulir Pesan Singkat -->
+                    <div class="lg:col-span-7 space-y-4">
+                        <form id="guestbookForm" class="space-y-3">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <input
+                                    id="visitorName"
+                                    type="text"
+                                    required
+                                    maxlength="40"
+                                    placeholder="Nama Anda"
+                                    class="w-full px-4 py-3 rounded-2xl bg-zinc-950/80 border border-zinc-700 text-sm text-white placeholder-zinc-400 focus:outline-none focus:border-amber-500 transition-colors"
+                                >
+                                <input
+                                    id="visitorOrigin"
+                                    type="text"
+                                    maxlength="40"
+                                    placeholder="Asal / Kampus (opsional)"
+                                    class="w-full px-4 py-3 rounded-2xl bg-zinc-950/80 border border-zinc-700 text-sm text-white placeholder-zinc-400 focus:outline-none focus:border-amber-500 transition-colors"
+                                >
+                            </div>
+                            <textarea
+                                id="visitorMessage"
+                                rows="3"
+                                required
+                                maxlength="180"
+                                placeholder="Tulis pesan singkat atau ajakan main bola / mabar..."
+                                class="w-full px-4 py-3 rounded-2xl bg-zinc-950/80 border border-zinc-700 text-sm text-white placeholder-zinc-400 focus:outline-none focus:border-amber-500 transition-colors resize-none"
+                            ></textarea>
+                            <button type="submit" class="w-full sm:w-auto px-6 py-3 rounded-2xl bg-white text-zinc-950 hover:bg-amber-400 font-semibold text-sm transition-colors active:scale-95">
+                                Kirim Sapaan
+                            </button>
+                        </form>
+
+                        <!-- Daftar Pesan Terbaru -->
+                        <div id="guestbookList" class="space-y-2.5 pt-2">
+                            <div class="p-3.5 rounded-2xl bg-zinc-950/60 border border-zinc-800 text-xs sm:text-sm">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="font-bold text-amber-400">Rekan FEB UNSRAT</span>
+                                    <span class="text-zinc-500 text-xs">Manado</span>
+                                </div>
+                                <p class="text-zinc-300 mt-1">Sukses selalu kuliah Manajemen di UNSRAT, Sertorio! Kapan-kapan kita futsal bareng.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-200 dark:border-zinc-800 bg-white/60 dark:bg-zinc-950/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-zinc-500 dark:text-zinc-400">
+            <p class="text-center sm:text-left">
+                &copy; <span id="currentYear">2026</span> <strong class="text-zinc-800 dark:text-zinc-200">Sertorio V. S. Freitas</strong> • Dili, Timor-Leste &rarr; Manado, Sulawesi Utara.
+            </p>
+            <a href="#beranda" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 hover:text-amber-500 transition-colors font-medium">
+                Kembali ke Atas
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Kotak Notifikasi (Toast) Pengganti alert() -->
+    <div id="toastContainer" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300 max-w-xs sm:max-w-sm">
+        <div class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-zinc-900 dark:bg-white text-white dark:text-zinc-950 shadow-2xl border border-zinc-700 dark:border-zinc-200 text-sm font-medium">
+            <span class="w-2.5 h-2.5 rounded-full bg-amber-500 shrink-0"></span>
+            <span id="toastMessage">Notifikasi</span>
+        </div>
+    </div>
+
+    <!-- Script Interaktif Utama -->
+    <script>
+        /**
+         * Menampilkan notifikasi toast halus di pojok kanan bawah (pengganti alert).
+         * @param {string} message - Pesan yang ingin ditampilkan ke pengguna.
+         */
+        let toastTimeout = null;
+        function showToast(message) {
+            try {
+                const container = document.getElementById('toastContainer');
+                const textEl = document.getElementById('toastMessage');
+                if (!container || !textEl) return;
+
+                textEl.textContent = message;
+                container.classList.remove('opacity-0', 'translate-y-3');
+                container.classList.add('opacity-100', 'translate-y-0');
+
+                clearTimeout(toastTimeout);
+                toastTimeout = setTimeout(() => {
+                    container.classList.remove('opacity-100', 'translate-y-0');
+                    container.classList.add('opacity-0', 'translate-y-3');
+                }, 3200);
+            } catch (error) {
+                console.error('Gagal menampilkan notifikasi:', error);
+            }
+        }
+
+        /**
+         * Menangani fallback apabila file lokal 104863.jpg belum ditemukan di lingkungan preview.
+         * @param {HTMLImageElement} imgEl - Elemen gambar profil.
+         */
+        function handleImageFallback(imgEl) {
+            try {
+                // Cegah loop error berulang
+                if (imgEl.dataset.fallbackApplied === 'true') return;
+                imgEl.dataset.fallbackApplied = 'true';
+                imgEl.src = 'https://placehold.co/600x800/09090b/f59e0b?text=Sertorio+V.+S.+Freitas';
+
+                // Tampilkan overlay interaktif agar pengguna mudah memilih foto dari galeri
+                const overlayEl = document.getElementById('photoFallbackOverlay');
+                if (overlayEl) {
+                    overlayEl.classList.remove('hidden');
+                }
+
+                // Tampilkan petunjuk kecil di bawah kartu foto
+                const hintEl = document.getElementById('photoFallbackHint');
+                if (hintEl) {
+                    hintEl.classList.remove('hidden');
+                }
+            } catch (error) {
+                console.error('Gagal menerapkan fallback gambar:', error);
+            }
+        }
+
+        /**
+         * Menghitung usia otomatis dan hitungan mundur ulang tahun berdasarkan tanggal lahir 09-05-2005.
+         */
+        function updateAgeAndBirthday() {
+            try {
+                const now = new Date();
+                const birthYear = 2005;
+                const birthMonth = 4; // Mei (0-indexed: 0=Jan, 4=Mei)
+                const birthDay = 9;
+
+                let age = now.getFullYear() - birthYear;
+                const hasHadBirthdayThisYear =
+                    now.getMonth() > birthMonth ||
+                    (now.getMonth() === birthMonth && now.getDate() >= birthDay);
+
+                if (!hasHadBirthdayThisYear) {
+                    age -= 1;
+                }
+
+                const heroAgeBadge = document.getElementById('heroAgeBadge');
+                if (heroAgeBadge) {
+                    heroAgeBadge.textContent = `${age} Tahun • Taurus`;
+                }
+
+                // Hitung sisa hari menuju ulang tahun berikutnya
+                let nextBirthday = new Date(now.getFullYear(), birthMonth, birthDay);
+                if (nextBirthday < new Date(now.getFullYear(), now.getMonth(), now.getDate())) {
+                    nextBirthday = new Date(now.getFullYear() + 1, birthMonth, birthDay);
+                }
+                const diffMs = nextBirthday - new Date(now.getFullYear(), now.getMonth(), now.getDate());
+                const diffDays = Math.round(diffMs / (1000 * 60 * 60 * 24));
+
+                const countdownEl = document.getElementById('birthdayCountdown');
+                if (countdownEl) {
+                    if (diffDays === 0) {
+                        countdownEl.textContent = `Selamat Ulang Tahun ke-${age}! 🎉`;
+                    } else {
+                        countdownEl.textContent = `Usia ${age} tahun • ${diffDays} hari lagi menuju 9 Mei`;
+                    }
+                }
+
+                // Perbarui tahun di footer
+                const yearEl = document.getElementById('currentYear');
+                if (yearEl) {
+                    yearEl.textContent = String(now.getFullYear());
+                }
+            } catch (error) {
+                console.error('Gagal menghitung usia:', error);
+            }
+        }
+
+        /**
+         * Memperbarui jam real-time untuk wilayah Manado (WITA / Asia/Makassar).
+         */
+        function updateManadoClock() {
+            try {
+                const clockEl = document.getElementById('manadoClock');
+                if (!clockEl) return;
+
+                const formatter = new Intl.DateTimeFormat('id-ID', {
+                    timeZone: 'Asia/Makassar',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: false,
+                });
+                clockEl.textContent = formatter.format(new Date());
+            } catch (error) {
+                console.error('Gagal memuat jam WITA:', error);
+            }
+        }
+
+        /**
+         * Menyalin ringkasan biodata profil ke clipboard menggunakan execCommand agar aman di iFrame.
+         */
+        function copyProfileSummary() {
+            const summaryText = [
+                'Profil Pribadi - Sertorio V. S. Freitas',
+                'Tempat, Tanggal Lahir: Dili, 09-05-2005',
+                'Asal Negara: Timor-Leste',
+                'Zodiak: Taurus',
+                'Alamat Sekarang: Manado, Sulawesi Utara',
+                'Pendidikan: Universitas Sam Ratulangi (UNSRAT)',
+                'Fakultas: Ekonomi dan Bisnis',
+                'Program Studi: Manajemen',
+                'Hobi: Bermain Bola / Game',
+            ].join('\n');
+
+            try {
+                const tempTextarea = document.createElement('textarea');
+                tempTextarea.value = summaryText;
+                tempTextarea.setAttribute('readonly', '');
+                tempTextarea.className = 'fixed -top-96 left-0 opacity-0';
+                document.body.appendChild(tempTextarea);
+                tempTextarea.select();
+                tempTextarea.setSelectionRange(0, 99999);
+
+                const copied = document.execCommand('copy');
+                document.body.removeChild(tempTextarea);
+
+                if (copied) {
+                    showToast('Ringkasan profil berhasil disalin ke clipboard!');
+            // 5. Fitur Muat / Ganti Foto Profil dari Perangkat (Galeri, Drag & Drop, atau URL)
+            const photoInput = document.getElementById('photoUploadInput');
+            const profilePhoto = document.getElementById('profilePhoto');
+            const photoOverlay = document.getElementById('photoFallbackOverlay');
+            const photoHint = document.getElementById('photoFallbackHint');
+            const photoDropZone = document.getElementById('photoDropZone');
+            const toggleUrlBoxBtn = document.getElementById('toggleUrlBoxBtn');
+            const photoUrlForm = document.getElementById('photoUrlForm');
+            const photoUrlInput = document.getElementById('photoUrlInput');
+            let activeObjectUrl = null;
+
+            /**
+             * Menerapkan file gambar yang dipilih pengguna langsung ke elemen foto profil.
+             * @param {File} file - File gambar dari input galeri atau drag & drop.
+             */
+            function applySelectedPhotoFile(file) {
+                try {
+                    if (!file || !profilePhoto) return;
+
+                    if (!file.type.startsWith('image/')) {
+                        showToast('Mohon pilih file gambar (JPG, PNG, atau WEBP).');
+                        return;
+                    }
+
+                    if (activeObjectUrl) {
+                        URL.revokeObjectURL(activeObjectUrl);
+                    }
+                    activeObjectUrl = URL.createObjectURL(file);
+                    profilePhoto.dataset.fallbackApplied = 'false';
+                    profilePhoto.src = activeObjectUrl;
+
+                    if (photoOverlay) photoOverlay.classList.add('hidden');
+                    if (photoHint) photoHint.classList.add('hidden');
+                    showToast('Foto profil Anda berhasil ditampilkan!');
+                } catch (error) {
+                    console.error('Gagal memuat foto:', error);
+                    showToast('Gagal memuat foto yang dipilih.');
+                }
+            }
+
+            // Input pilih foto dari galeri / file perangkat
+            if (photoInput) {
+                photoInput.addEventListener('change', (event) => {
+                    const file = event.target.files && event.target.files[0];
+                    if (file) {
+                        applySelectedPhotoFile(file);
+                    }
+                });
+            }
+
+            // Dukungan Drag & Drop foto langsung ke bingkai foto
+            if (photoDropZone) {
+                photoDropZone.addEventListener('dragover', (event) => {
+                    event.preventDefault();
+                    photoDropZone.classList.add('ring-4', 'ring-amber-400');
+                });
+
+                photoDropZone.addEventListener('dragleave', () => {
+                    photoDropZone.classList.remove('ring-4', 'ring-amber-400');
+                });
+
+                photoDropZone.addEventListener('drop', (event) => {
+                    event.preventDefault();
+                    photoDropZone.classList.remove('ring-4', 'ring-amber-400');
+                    const file = event.dataTransfer && event.dataTransfer.files && event.dataTransfer.files[0];
+                    if (file) {
+                        applySelectedPhotoFile(file);
+                    }
+                });
+            }
+
+            // Tampilkan / sembunyikan kolom input URL foto
+            if (toggleUrlBoxBtn && photoUrlForm) {
+                toggleUrlBoxBtn.addEventListener('click', () => {
+                    photoUrlForm.classList.toggle('hidden');
+                    if (!photoUrlForm.classList.contains('hidden') && photoUrlInput) {
+                        photoUrlInput.focus();
+                    }
+                });
+            }
+
+            // Terapkan foto dari URL publik yang dimasukkan pengguna
+            if (photoUrlForm && photoUrlInput && profilePhoto) {
+                photoUrlForm.addEventListener('submit', (event) => {
+                    event.preventDefault();
+                    const url = photoUrlInput.value.trim();
+                    if (!url) {
+                        showToast('Mohon masukkan URL foto yang valid.');
+                        return;
+                    }
+                    profilePhoto.dataset.fallbackApplied = 'false';
+                    profilePhoto.src = url;
+                    if (photoOverlay) photoOverlay.classList.add('hidden');
+                    if (photoHint) photoHint.classList.add('hidden');
+                    showToast('Memuat foto dari tautan...');
+                });
+            }
+
+            // 6. Tab Interaktif pada Bagian Pendidikan
+            const tabContents = {
+                studi: {
+                    title: 'Ilmu Manajemen & Bisnis Modern',
+                    desc: 'Mendalami perencanaan bisnis, manajemen organisasi, strategi pemasaran, keuangan, serta pengambilan keputusan yang efektif di Fakultas Ekonomi dan Bisnis UNSRAT.',
+                },
+                minat: {
+                    title: 'Komunikasi, Kepemimpinan & Kerja Tim',
+                    desc: 'Terbiasa membangun kerja sama lintas budaya antara Timor-Leste dan Indonesia, adaptif di lingkungan baru, serta mengasah kepemimpinan melalui kuliah dan olahraga tim.',
+                },
+                visi: {
+                    title: 'Berkontribusi untuk Masa Depan',
+                    desc: 'Menyelesaikan studi Manajemen di UNSRAT dengan prestasi terbaik dan menerapkan ilmu ekonomi serta bisnis untuk memberikan dampak positif bagi keluarga dan masyarakat.',
+                },
+            };
+
+            const tabButtons = document.querySelectorAll('.edu-tab-btn');
+            const tabContainer = document.getElementById('eduTabContent');
+
+            tabButtons.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const key = btn.dataset.tab;
+                    const data = tabContents[key];
+                    if (!data || !tabContainer) return;
+
+                    // Perbarui gaya tombol aktif
+                    tabButtons.forEach((b) => {
+                        b.className = 'edu-tab-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-zinc-200/80 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-300 dark:hover:bg-zinc-700 transition-colors';
+                    });
+                    btn.className = 'edu-tab-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-amber-500 text-zinc-950 transition-colors';
+
+                    // Perbarui isi teks tab secara aman
+                    tabContainer.innerHTML = '';
+                    const titleEl = document.createElement('p');
+                    titleEl.className = 'font-semibold text-zinc-900 dark:text-white';
+                    titleEl.textContent = data.title;
+
+                    const descEl = document.createElement('p');
+                    descEl.textContent = data.desc;
+
+                    tabContainer.appendChild(titleEl);
+                    tabContainer.appendChild(descEl);
+                });
+            });
+
+            // 7. Tombol Sapa / Apresiasi (Kudos)
+            const kudosBtn = document.getElementById('kudosBtn');
+            const kudosCountEl = document.getElementById('kudosCount');
+            let kudosTotal = 12;
+
+            if (kudosBtn && kudosCountEl) {
+                kudosBtn.addEventListener('click', () => {
+                    kudosTotal += 1;
+                    kudosCountEl.textContent = String(kudosTotal);
+                    showToast('Terima kasih sudah menyapa Sertorio! 👋');
+                });
+            }
+
+            // 8. Formulir Buku Tamu / Sapaan Singkat
+            const guestbookForm = document.getElementById('guestbookForm');
+            const guestbookList = document.getElementById('guestbookList');
+
+            if (guestbookForm && guestbookList) {
+                guestbookForm.addEventListener('submit', (event) => {
+                    event.preventDefault();
+                    try {
+                        const nameInput = document.getElementById('visitorName');
+                        const originInput = document.getElementById('visitorOrigin');
+                        const msgInput = document.getElementById('visitorMessage');
+
+                        const name = nameInput.value.trim();
+                        const origin = originInput.value.trim() || 'Pengunjung';
+                        const msg = msgInput.value.trim();
+
+                        if (!name || !msg) {
+                            showToast('Mohon lengkapi nama dan pesan Anda.');
+                            return;
+                        }
+
+                        // Buat kartu pesan baru dengan textContent (aman dari XSS)
+                        const card = document.createElement('div');
+                        card.className = 'p-3.5 rounded-2xl bg-zinc-950/60 border border-amber-500/40 text-xs sm:text-sm';
+
+                        const header = document.createElement('div');
+                        header.className = 'flex items-center justify-between gap-2';
+
+                        const nameSpan = document.createElement('span');
+                        nameSpan.className = 'font-bold text-amber-400';
+                        nameSpan.textContent = name;
+
+                        const originSpan = document.createElement('span');
+                        originSpan.className = 'text-zinc-400 text-xs';
+                        originSpan.textContent = origin;
+
+                        const msgP = document.createElement('p');
+                        msgP.className = 'text-zinc-200 mt-1';
+                        msgP.textContent = msg;
+
+                        header.appendChild(nameSpan);
+                        header.appendChild(originSpan);
+                        card.appendChild(header);
+                        card.appendChild(msgP);
+
+                        guestbookList.prepend(card);
+                        guestbookForm.reset();
+                        showToast(`Sapaan dari ${name} berhasil ditambahkan!`);
+                    } catch (error) {
+                        console.error('Gagal mengirim sapaan:', error);
+                        showToast('Gagal mengirim sapaan.');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+```
